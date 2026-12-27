@@ -81,7 +81,17 @@ const Home = () => {
               className="bg-slate-800/60 border border-slate-700/60 rounded-2xl p-5"
             >
               <div className="text-sm font-semibold text-white leading-snug">{c.short}</div>
-              <div className="mt-2 text-xs text-slate-400">Earned {c.earned}</div>
+              <div className="mt-2 text-xs text-slate-400">
+                Earned {c.earned}
+                {c.url && (
+                  <>
+                    {' · '}
+                    <a href={c.url} target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:text-amber-300">
+                      Verify on Microsoft Learn
+                    </a>
+                  </>
+                )}
+              </div>
             </motion.div>
           ))}
         </div>

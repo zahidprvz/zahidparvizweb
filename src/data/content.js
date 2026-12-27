@@ -1,3 +1,5 @@
+import resumePdf from '../assets/zahid-parviz-resume.pdf';
+
 // All portfolio content lives here. Every claim on the site comes from this file,
 // so keep it factual: no client names, no unverified numbers.
 // To add a case study: add an object to caseStudies. To add a repo: add to codeSamples.
@@ -14,7 +16,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/zahidprvz',
   github: 'https://github.com/zahidprvz',
   // Set to an imported PDF once the updated resume is ready (see Header, Home, Footer).
-  resume: null,
+  resume: resumePdf,
 };
 
 // Active Microsoft certifications, newest first. Verify links on the Microsoft Learn transcript.
@@ -23,6 +25,7 @@ export const certifications = [
     name: 'Microsoft Certified: Agentic AI Business Solutions Architect Expert',
     short: 'Agentic AI Business Solutions Architect Expert (AB-100)',
     earned: 'December 2026',
+    url: 'https://learn.microsoft.com/api/credentials/share/en-gb/zahidprvz/14294B8599FE9CF2?sharingId=1322E6162E3C13C5',
   },
   {
     name: 'Microsoft Certified: Power Platform Developer Associate',
@@ -40,7 +43,7 @@ export const metrics = [
   { value: '12+ yrs', label: 'of audit history migrated from Salesforce to Dynamics 365 for a UK client' },
   { value: '3', label: 'active Microsoft certifications, including an Expert-level architect credential' },
   { value: '2', label: 'production go-lives delivered as the primary technical consultant' },
-  { value: '7', label: 'vendor invoice formats parsed automatically in a live finance process' },
+  { value: '20,000', label: 'invoices a month parsed automatically across 7 vendor formats' },
 ];
 
 // Tasteful gradient covers so nothing depends on an image host.
@@ -78,20 +81,20 @@ export const caseStudies = [
     slug: 'vendor-invoice-automation',
     title: 'Vendor Invoice Automation Without Per-Page AI Costs',
     sector: 'US Logistics',
-    headline: 'Invoices from 7 vendors parsed automatically, in production',
+    headline: 'Around 20,000 invoices a month from 7 vendors, parsed in production',
     gradient: gradients.automate,
     tags: ['Power Automate', 'Office Scripts', 'Dataverse'],
     summary:
       'Designed an email-triggered invoice intake that parses each vendor\u2019s format with its own Office Script, chosen over AI document processing to avoid per-page costs.',
     sections: {
       context:
-        'A US logistics organisation receives invoices by email from several vendors, each with its own layout, and needed them captured in its business application.',
+        'A US logistics organisation receives around 20,000 invoices a month by email from seven vendors, each with its own layout, and needed them captured in its business application.',
       problem:
         'Manual entry was slow, and AI document processing priced per page would have added a running cost on every invoice.',
       approach:
         'I built an email-triggered Power Automate flow that routes each invoice to a vendor-specific Office Script, which extracts the fields into a consistent structure for the system of record. I delivered the go-live as the primary technical consultant.',
       result:
-        'Invoices from 7 vendors are parsed automatically in production, with no per-page AI charge.',
+        'Around 20,000 invoices a month from 7 vendors are parsed automatically in production, with no per-page AI charge.',
       stack: ['Power Automate', 'Office Scripts', 'Excel Online', 'Dataverse'],
     },
   },
