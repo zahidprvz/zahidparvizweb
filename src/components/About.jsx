@@ -36,7 +36,7 @@ const skillGroups = [
       { icon: <FaCloud />, name: 'Azure Data Factory' },
       { icon: <FaServer />, name: 'Azure Functions & Logic Apps' },
       { icon: <FaDatabase />, name: 'Dual Write (D365 CE / F&O)' },
-      { icon: <SiGithubactions />, name: 'CI/CD (GitHub Actions)' },
+      { icon: <SiGithubactions />, name: 'CI/CD (Azure DevOps, GitHub Actions)' },
     ],
   },
   {

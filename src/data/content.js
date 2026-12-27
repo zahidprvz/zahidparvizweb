@@ -68,9 +68,9 @@ export const caseStudies = [
       problem:
         'New hires had to exist in Dynamics 365 before teams could work with them, and the two systems had no automated link between them.',
       approach:
-        'I designed and built a C# Azure Function that reads newly hired people from Workday, maps them to the Dynamics 365 data model, and creates or updates the matching Dataverse records.',
+        'I designed and built a C# Azure Function that reads newly hired people from Workday, maps them to the Dynamics 365 data model, and creates or updates the matching Dataverse records. When a person has no matching contact and cannot be created under the agreed criteria, the function emails the relevant business stakeholder with the details so the gap is visible instead of silently skipped.',
       result:
-        'Hiring in Workday now flows into Dynamics 365 without a manual hand-off between the HR and CRM teams.',
+        'Hiring in Workday now flows into Dynamics 365 without a manual hand-off, and the exceptions reach a named owner.',
       stack: ['Azure Functions', 'C# / .NET', 'Dataverse Web API', 'Workday', 'Dynamics 365 CE'],
     },
   },
@@ -101,19 +101,19 @@ export const caseStudies = [
     sector: 'UK Financial Services',
     headline: '12+ years of audit history moved from Salesforce to Dynamics 365',
     gradient: gradients.migrate,
-    tags: ['Azure Data Factory', 'Dynamics 365 CE', 'Dataverse'],
+    tags: ['Azure Data Factory', 'Dynamics 365 CE', 'Dual Write'],
     summary:
-      'Worked on the Azure Data Factory pipelines that migrated more than twelve years of audit records from Salesforce into Dynamics 365 CE for a UK organisation.',
+      'Worked on the Azure Data Factory pipelines that migrated more than twelve years of audit records from Salesforce into Dynamics 365 CE for a UK organisation, with Dual Write keeping CRM and Finance and Operations in sync.',
     sections: {
       context:
         'A UK financial services organisation was consolidating onto the Microsoft platform and needed more than twelve years of audit records moved from Salesforce into Dynamics 365 CE.',
       problem:
         'The volume of historical records made throughput the main constraint, and every load had to respect Dataverse service-protection limits.',
       approach:
-        'I worked on the Azure Data Factory pipelines that extracted the Salesforce audit records, transformed them for the Dynamics 365 data model and loaded them into Dataverse within platform limits.',
+        'I worked on the Azure Data Factory pipelines that extracted the Salesforce audit records, transformed them for the Dynamics 365 data model and loaded them into Dataverse within platform limits, and on the Dual Write setup between Dynamics 365 CE and Finance and Operations.',
       result:
         'More than twelve years of audit history was migrated into Dynamics 365 CE. This was my first project at Devsinc.',
-      stack: ['Azure Data Factory', 'Dynamics 365 CE', 'Dataverse', 'SQL'],
+      stack: ['Azure Data Factory', 'Dynamics 365 CE', 'Dataverse', 'Dual Write', 'Finance and Operations'],
     },
   },
   {
@@ -190,5 +190,5 @@ export const codeSamples = [
 export const techStack = [
   'Dynamics 365 CE', 'Dataverse', 'Power Apps', 'Power Automate', 'Power Pages',
   'C# / .NET', 'TypeScript', 'JavaScript', 'PCF', 'Azure Functions', 'Logic Apps',
-  'Azure Data Factory', 'Dual Write', 'ASP.NET Core', 'SQL', 'GitHub Actions', 'PAC CLI',
+  'Azure Data Factory', 'Dual Write', 'ASP.NET Core', 'SQL', 'Azure DevOps Pipelines', 'Power Platform Pipelines', 'GitHub Actions', 'PAC CLI',
 ];
