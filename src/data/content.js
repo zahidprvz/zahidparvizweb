@@ -101,19 +101,19 @@ export const caseStudies = [
     sector: 'UK Financial Services',
     headline: '12+ years of audit history moved from Salesforce to Dynamics 365',
     gradient: gradients.migrate,
-    tags: ['Azure Data Factory', 'Dynamics 365 CE', 'Dual Write'],
+    tags: ['Azure Data Factory', 'Dynamics 365 CE', 'Dataverse'],
     summary:
-      'Worked on the Azure Data Factory pipelines that migrated more than twelve years of audit records from Salesforce into Dynamics 365 CE for a UK organisation, with Dual Write keeping CRM and Finance and Operations in sync.',
+      'Worked on the Azure Data Factory pipelines that migrated more than twelve years of audit records from Salesforce into Dynamics 365 CE for a UK organisation.',
     sections: {
       context:
         'A UK financial services organisation was consolidating onto the Microsoft platform and needed more than twelve years of audit records moved from Salesforce into Dynamics 365 CE.',
       problem:
         'The volume of historical records made throughput the main constraint, and every load had to respect Dataverse service-protection limits.',
       approach:
-        'I worked on the Azure Data Factory pipelines that extracted the Salesforce audit records, transformed them for the Dynamics 365 data model and loaded them into Dataverse within platform limits, and on the Dual Write setup between Dynamics 365 CE and Finance and Operations.',
+        'I worked on the Azure Data Factory pipelines that extracted the Salesforce audit records, transformed them for the Dynamics 365 data model and loaded them into Dataverse within platform limits.',
       result:
         'More than twelve years of audit history was migrated into Dynamics 365 CE. This was my first project at Devsinc.',
-      stack: ['Azure Data Factory', 'Dynamics 365 CE', 'Dataverse', 'Dual Write', 'Finance and Operations'],
+      stack: ['Azure Data Factory', 'Dynamics 365 CE', 'Dataverse', 'SQL'],
     },
   },
   {
@@ -139,23 +139,23 @@ export const caseStudies = [
   },
   {
     slug: 'custom-page-third-party-integration',
-    title: 'Third-Party Data Inside Dynamics 365 CE',
+    title: 'Third-Party Data and Dual Write in Dynamics 365',
     sector: 'US Healthcare',
-    headline: 'A Custom Page that renders external data natively in the app',
+    headline: 'A Custom Page for external data, and CRM kept in sync with Finance and Operations',
     gradient: gradients.integrate,
-    tags: ['Custom Pages', 'Power Automate', 'Webhooks', 'GitHub Actions'],
+    tags: ['Custom Pages', 'Dual Write', 'Power Automate', 'GitHub Actions'],
     summary:
-      'Built a Custom Page that fetches and renders third-party data inside Dynamics 365 CE, with CI/CD across managed environments.',
+      'Built a Custom Page that renders third-party data inside Dynamics 365 CE, worked on Dual Write between CE and Finance and Operations, and set up CI/CD across managed environments.',
     sections: {
       context:
         'A US healthcare organisation needed external third-party data shown inside Dynamics 365 CE, where the standard forms could not present it.',
       problem:
         'The out-of-the-box model could not render the external data the business needed, and deployments across environments were manual.',
       approach:
-        'I built a Custom Page that calls Power Automate flows and external webhooks to fetch and render the data inside the app, and set up GitHub Actions CI/CD for the managed environments.',
+        'I built a Custom Page that calls Power Automate flows and external webhooks to fetch and render the data inside the app, worked on Dual Write between Dynamics 365 CE and Finance and Operations so shared records stay consistent across CRM and ERP, and set up GitHub Actions CI/CD for the managed environments.',
       result:
-        'Users see the third-party data inside Dynamics 365 CE, and solution releases go through a pipeline instead of manual steps.',
-      stack: ['Custom Pages', 'Power Automate', 'Webhooks', 'GitHub Actions', 'Dynamics 365 CE'],
+        'Users see the third-party data inside Dynamics 365 CE, CRM and ERP records stay in sync, and solution releases go through a pipeline instead of manual steps.',
+      stack: ['Custom Pages', 'Dual Write', 'Finance and Operations', 'Power Automate', 'Webhooks', 'GitHub Actions', 'Dynamics 365 CE'],
     },
   },
 ];
