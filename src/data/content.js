@@ -1,23 +1,46 @@
-// All portfolio content lives here. No database, no Firebase, nothing to break.
+// All portfolio content lives here. Every claim on the site comes from this file,
+// so keep it factual: no client names, no unverified numbers.
 // To add a case study: add an object to caseStudies. To add a repo: add to codeSamples.
 
 export const profile = {
   name: 'Zahid Parviz',
-  title: 'Dynamics 365 CE & Power Platform Engineer',
+  title: 'Senior Software Engineer, Dynamics 365 CE & Power Platform',
+  shortTitle: 'Senior Software Engineer · Dynamics 365 CE & Power Platform',
   tagline:
-    'I build and integrate enterprise Microsoft business applications for US and UK clients, and I am moving toward AI-driven solution architecture.',
+    'I design and build Dynamics 365 CE, Power Platform and Azure solutions for US and UK organisations, from requirements and data model through plugins, integrations and controlled release.',
   email: 'pervaizzahid55@gmail.com',
   phone: '+92 346 676 2841',
   location: 'Lahore, Pakistan',
-  linkedin: 'https://linkedin.com/in/zahidprvz',
+  linkedin: 'https://www.linkedin.com/in/zahidprvz',
   github: 'https://github.com/zahidprvz',
+  // Set to an imported PDF once the updated resume is ready (see Header, Home, Footer).
+  resume: null,
 };
 
+// Active Microsoft certifications, newest first. Verify links on the Microsoft Learn transcript.
+export const certifications = [
+  {
+    name: 'Microsoft Certified: Agentic AI Business Solutions Architect Expert',
+    short: 'Agentic AI Business Solutions Architect Expert (AB-100)',
+    earned: 'December 2026',
+  },
+  {
+    name: 'Microsoft Certified: Power Platform Developer Associate',
+    short: 'Power Platform Developer Associate (AB-400)',
+    earned: 'November 2026',
+  },
+  {
+    name: 'Microsoft Certified: Power Platform Functional Consultant Associate',
+    short: 'Power Platform Functional Consultant Associate (PL-200)',
+    earned: 'May 2025',
+  },
+];
+
 export const metrics = [
-  { value: '94%', label: 'pipeline performance gain on a multi-year data migration' },
-  { value: '200+', label: 'Power Automate flows built and maintained' },
-  { value: '110+', label: 'production tickets at 99%+ first-pass acceptance' },
-  { value: '12+ yrs', label: 'of audit data migrated with zero data loss' },
+  { value: '12+ yrs', label: 'of audit history migrated from Salesforce to Dynamics 365 for a UK client' },
+  { value: '3', label: 'active Microsoft certifications, including an Expert-level architect credential' },
+  { value: '2', label: 'production go-lives delivered as the primary technical consultant' },
+  { value: '7', label: 'vendor invoice formats parsed automatically in a live finance process' },
 ];
 
 // Tasteful gradient covers so nothing depends on an image host.
@@ -25,69 +48,113 @@ const gradients = {
   azure: 'from-sky-600 via-blue-700 to-slate-900',
   migrate: 'from-amber-500 via-orange-600 to-slate-900',
   integrate: 'from-emerald-600 via-teal-700 to-slate-900',
+  sync: 'from-indigo-600 via-violet-700 to-slate-900',
+  automate: 'from-rose-600 via-red-700 to-slate-900',
 };
 
 export const caseStudies = [
   {
+    slug: 'workday-to-dynamics-365-workforce-sync',
+    title: 'Workday to Dynamics 365 Workforce Sync',
+    sector: 'Global Nonprofit',
+    headline: 'An Azure Function that brings new Workday hires into Dynamics 365',
+    gradient: gradients.sync,
+    tags: ['Azure Functions', 'C#', 'Dataverse', 'Workday'],
+    summary:
+      'Built from scratch an Azure Function that picks up people hired in Workday and creates or updates their records in the organisation\u2019s Dynamics 365 system.',
+    sections: {
+      context:
+        'A global nonprofit manages its staff and field personnel in Workday, while the operational work around those people runs in Dynamics 365 CE.',
+      problem:
+        'New hires had to exist in Dynamics 365 before teams could work with them, and the two systems had no automated link between them.',
+      approach:
+        'I designed and built a C# Azure Function that reads newly hired people from Workday, maps them to the Dynamics 365 data model, and creates or updates the matching Dataverse records.',
+      result:
+        'Hiring in Workday now flows into Dynamics 365 without a manual hand-off between the HR and CRM teams.',
+      stack: ['Azure Functions', 'C# / .NET', 'Dataverse Web API', 'Workday', 'Dynamics 365 CE'],
+    },
+  },
+  {
+    slug: 'vendor-invoice-automation',
+    title: 'Vendor Invoice Automation Without Per-Page AI Costs',
+    sector: 'US Logistics',
+    headline: 'Invoices from 7 vendors parsed automatically, in production',
+    gradient: gradients.automate,
+    tags: ['Power Automate', 'Office Scripts', 'Dataverse'],
+    summary:
+      'Designed an email-triggered invoice intake that parses each vendor\u2019s format with its own Office Script, chosen over AI document processing to avoid per-page costs.',
+    sections: {
+      context:
+        'A US logistics organisation receives invoices by email from several vendors, each with its own layout, and needed them captured in its business application.',
+      problem:
+        'Manual entry was slow, and AI document processing priced per page would have added a running cost on every invoice.',
+      approach:
+        'I built an email-triggered Power Automate flow that routes each invoice to a vendor-specific Office Script, which extracts the fields into a consistent structure for the system of record. I delivered the go-live as the primary technical consultant.',
+      result:
+        'Invoices from 7 vendors are parsed automatically in production, with no per-page AI charge.',
+      stack: ['Power Automate', 'Office Scripts', 'Excel Online', 'Dataverse'],
+    },
+  },
+  {
     slug: 'salesforce-to-dynamics-365-audit-migration',
     title: 'Salesforce to Dynamics 365 Audit Migration',
     sector: 'UK Financial Services',
-    headline: '32 seconds to 2 seconds per batch, a 94% reduction',
+    headline: '12+ years of audit history moved from Salesforce to Dynamics 365',
     gradient: gradients.migrate,
-    tags: ['Azure Data Factory', 'Dynamics 365 CE', 'Dual Write', 'Python'],
+    tags: ['Azure Data Factory', 'Dynamics 365 CE', 'Dataverse'],
     summary:
-      'Re-engineered the Azure Data Factory pipelines that migrated 12+ years of audit records from Salesforce to Dynamics 365, cutting per-batch processing from 32 seconds to 2 seconds.',
+      'Worked on the Azure Data Factory pipelines that migrated more than twelve years of audit records from Salesforce into Dynamics 365 CE for a UK organisation.',
     sections: {
       context:
-        'A UK financial services client was consolidating onto the Microsoft platform and needed more than twelve years of audit records moved from Salesforce into Dynamics 365 CE, with the CRM and ERP sides kept in sync.',
+        'A UK financial services organisation was consolidating onto the Microsoft platform and needed more than twelve years of audit records moved from Salesforce into Dynamics 365 CE.',
       problem:
-        'The existing pipeline processed records at around 32 seconds per batch. At that rate, migrating over a decade of audit data did not fit the delivery window, and the boundary between CRM and ERP created data-consistency risk that would only surface under load.',
+        'The volume of historical records made throughput the main constraint, and every load had to respect Dataverse service-protection limits.',
       approach:
-        'I re-engineered the Azure Data Factory pipelines and added Python-based transformations to reshape and clean records before load, tuned batch handling to remove the per-batch overhead, and implemented Dual Write between Dynamics 365 CE and Finance and Operations for real-time bidirectional synchronisation.',
+        'I worked on the Azure Data Factory pipelines that extracted the Salesforce audit records, transformed them for the Dynamics 365 data model and loaded them into Dataverse within platform limits.',
       result:
-        'Per-batch processing dropped from 32 seconds to 2 seconds, a 94% reduction, and the full migration completed with zero data loss across migrated records.',
-      stack: ['Azure Data Factory', 'Python', 'Dynamics 365 CE', 'Dual Write', 'Finance and Operations'],
+        'More than twelve years of audit history was migrated into Dynamics 365 CE. This was my first project at Devsinc.',
+      stack: ['Azure Data Factory', 'Dynamics 365 CE', 'Dataverse', 'SQL'],
     },
   },
   {
     slug: 'on-premises-to-azure-crm-migration',
-    title: 'On-Premises to Azure CRM Migration',
+    title: 'On-Premises to Cloud CRM Migration',
     sector: 'US Public Sector',
-    headline: 'Legacy CRM to Azure with zero data-integrity issues',
+    headline: 'Legacy on-premises Dynamics CRM moved to the Microsoft cloud',
     gradient: gradients.azure,
-    tags: ['Azure', 'Dynamics 365 CE', 'ASP.NET', 'C#', 'SQL Server'],
+    tags: ['Dynamics 365 CE', 'ASP.NET Core', 'Logic Apps', 'GitHub Actions'],
     summary:
-      'Led a legacy on-premises Dynamics CRM migration to Azure for a public-sector client, rebuilding portal integrations for cloud runtime and engineering a real-time data export tool.',
+      'Co-led the engineering delivery of a state legislative body\u2019s move from on-premises Dynamics CRM to the Microsoft cloud.',
     sections: {
       context:
-        'A US public-sector client was running a legacy on-premises Dynamics CRM and needed to move to Azure while keeping a public-facing SQL store continuously up to date.',
+        'A US state legislative body ran a legacy on-premises Dynamics CRM with ASP.NET portal integrations and a SQL store that other systems depended on.',
       problem:
-        'The existing ASP.NET portal integrations were not compatible with the cloud runtime, and the client required real-time data availability with no tolerance for data-integrity errors during the cutover.',
+        'The portal integrations relied on legacy server dependencies that do not exist in the cloud, and the SQL workloads had to stay in sync after cutover.',
       approach:
-        'I rebuilt the ASP.NET portal integrations for the cloud runtime, designed the migration path, and engineered a C# tool that exported Dynamics data to SQL Server in real time so the public-facing store stayed current.',
+        'With a colleague I co-led the engineering work: modernised the ASP.NET Core integrations onto authenticated cloud service interfaces, set up real-time sync between Dynamics 365, Logic Apps and SQL with retries and reconciliation, and built a GitHub Actions and PAC CLI pipeline for governed promotion across environments.',
       result:
-        'The environment went live in April 2026 with zero data-integrity issues across the full UAT cycle.',
-      stack: ['Azure', 'Dynamics 365 CE', 'ASP.NET', 'C#', 'SQL Server'],
+        'The platform moved to the cloud with its legislative workflows and access boundaries intact, and releases now go through an automated pipeline.',
+      stack: ['Dynamics 365 CE', 'ASP.NET Core', 'Azure Logic Apps', 'SQL Server', 'GitHub Actions', 'PAC CLI'],
     },
   },
   {
     slug: 'custom-page-third-party-integration',
-    title: 'Native Third-Party Data Inside Dynamics 365 CE',
+    title: 'Third-Party Data Inside Dynamics 365 CE',
     sector: 'US Healthcare',
-    headline: 'Custom Page and Webhooks, with CI/CD that ended deployment incidents',
+    headline: 'A Custom Page that renders external data natively in the app',
     gradient: gradients.integrate,
     tags: ['Custom Pages', 'Power Automate', 'Webhooks', 'GitHub Actions'],
     summary:
-      'Built a Custom Page solution that fetches and renders third-party data natively inside Dynamics 365 CE, and established CI/CD that removed recurring deployment incidents.',
+      'Built a Custom Page that fetches and renders third-party data inside Dynamics 365 CE, with CI/CD across managed environments.',
     sections: {
       context:
-        'A US healthcare client needed external third-party data fetched and displayed natively inside Dynamics 365 CE, where the standard platform model did not support the required rendering.',
+        'A US healthcare organisation needed external third-party data shown inside Dynamics 365 CE, where the standard forms could not present it.',
       problem:
-        'The out-of-the-box model could not present the external data the business needed, and recurring deployment incidents across managed environments were costing the team time.',
+        'The out-of-the-box model could not render the external data the business needed, and deployments across environments were manual.',
       approach:
-        'I built a Custom Page that invokes Power Automate flows and external Webhooks to fetch and render dynamic third-party data inside the app, and established GitHub Actions CI/CD across the managed environments.',
+        'I built a Custom Page that calls Power Automate flows and external webhooks to fetch and render the data inside the app, and set up GitHub Actions CI/CD for the managed environments.',
       result:
-        'Third-party data now renders natively inside Dynamics 365 CE, and the CI/CD pipeline removed the recurring deployment incidents.',
+        'Users see the third-party data inside Dynamics 365 CE, and solution releases go through a pipeline instead of manual steps.',
       stack: ['Custom Pages', 'Power Automate', 'Webhooks', 'GitHub Actions', 'Dynamics 365 CE'],
     },
   },
@@ -96,7 +163,7 @@ export const caseStudies = [
 export const codeSamples = [
   {
     title: 'Dynamics 365 CE Plugin Library',
-    desc: 'C# plugins extending Dynamics 365 CE behavior across Sales and Customer Service, built for testability and clean separation of concerns.',
+    desc: 'C# plugins extending Dynamics 365 CE behaviour across Sales and Customer Service.',
     tags: ['C#', 'Plugins', 'Dataverse'],
     github: 'https://github.com/zahidprvz/CRMPluginsProject',
   },
@@ -121,7 +188,7 @@ export const codeSamples = [
 ];
 
 export const techStack = [
-  'Dynamics 365 CE', 'Power Apps', 'Power Automate', 'Power Pages', 'Dataverse',
-  'C# / .NET', 'Azure Data Factory', 'Azure Functions', 'Logic Apps',
-  'Dual Write', 'PCF', 'SQL', 'JavaScript', 'GitHub Actions',
+  'Dynamics 365 CE', 'Dataverse', 'Power Apps', 'Power Automate', 'Power Pages',
+  'C# / .NET', 'TypeScript', 'JavaScript', 'PCF', 'Azure Functions', 'Logic Apps',
+  'Azure Data Factory', 'Dual Write', 'ASP.NET Core', 'SQL', 'GitHub Actions', 'PAC CLI',
 ];

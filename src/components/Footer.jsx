@@ -1,7 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FiGithub, FiLinkedin, FiMail, FiPhone, FiDownload } from 'react-icons/fi';
-import resumeFile from '../assets/zahidparviz.pdf';
+import { FiGithub, FiLinkedin, FiMail, FiPhone } from 'react-icons/fi';
+import PrimaryCta from './PrimaryCta';
+import { profile } from '../data/content';
 
 const socialLinks = [
   { href: 'https://github.com/zahidprvz', icon: <FiGithub />, label: 'GitHub' },
@@ -20,7 +21,7 @@ const Footer = () => (
         <div>
           <h3 className="text-xl font-bold text-white mb-2">Zahid Parviz</h3>
           <p className="text-slate-400 max-w-sm mx-auto md:mx-0">
-            Enterprise Microsoft business applications: Dynamics 365 CE, Power Platform, and Azure integration. Microsoft Certified (PL-200).
+            Senior Software Engineer at Devsinc, a Microsoft Partner. Dynamics 365 CE, Power Platform and Azure integration. Microsoft Certified Agentic AI Business Solutions Architect Expert.
           </p>
         </div>
         <div className="flex flex-col items-center md:items-start">
@@ -36,11 +37,8 @@ const Footer = () => (
           </div>
         </div>
         <div className="flex flex-col items-center md:items-start">
-          <h3 className="text-lg font-semibold text-white mb-4">Resume</h3>
-          <a href={resumeFile} download="Zahid_Parviz_Resume.pdf"
-             className="flex items-center gap-2 text-slate-900 bg-amber-400 px-5 py-2.5 rounded-full font-bold hover:bg-amber-300 transition-colors">
-            <FiDownload /> Download
-          </a>
+          <h3 className="text-lg font-semibold text-white mb-4">{profile.resume ? 'Resume' : 'Profile'}</h3>
+          <PrimaryCta className="flex items-center gap-2 text-slate-900 bg-amber-400 px-5 py-2.5 rounded-full font-bold hover:bg-amber-300 transition-colors" />
         </div>
       </div>
       <div className="border-t border-slate-800/60 mt-10 pt-6 text-center">

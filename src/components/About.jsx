@@ -24,7 +24,7 @@ const skillGroups = [
     icon: <FaBolt className="text-2xl" />,
     items: [
       { icon: <FaBolt />, name: 'Power Apps (Model-driven, Canvas)' },
-      { icon: <FaNetworkWired />, name: 'Power Automate (200+ flows)' },
+      { icon: <FaNetworkWired />, name: 'Power Automate' },
       { icon: <FaCloud />, name: 'Power Pages' },
       { icon: <FaDatabase />, name: 'Dataverse & Solution ALM' },
     ],
@@ -62,22 +62,40 @@ const principles = [
   },
   {
     title: 'Ship, then harden',
-    body: 'Solution lifecycle management, CI/CD, and zero-data-loss migrations aren\u2019t extra steps after the work. They are the work. A delivery without them isn\u2019t finished.',
+    body: 'Solution lifecycle management, CI/CD and controlled migrations aren\u2019t extra steps after the work. They are the work. A delivery without them isn\u2019t finished.',
   },
 ];
 
 const experiences = [
   {
     company: 'Devsinc (Microsoft Partner)',
+    position: 'Senior Software Engineer',
+    duration: 'Dec 2026 - Present',
+    description: 'Dynamics 365 CE, Power Platform and Azure delivery for US and UK organisations through international consulting partner engagements. Leading a C# plugin upgrade programme for a global nonprofit, owning written client communication, and contributing to solution proposals.',
+  },
+  {
+    company: 'Devsinc (Microsoft Partner)',
     position: 'Software Engineer II',
-    duration: 'Jan 2025 - Present',
-    description: 'Delivering Dynamics 365 CE, Power Platform, and Azure solutions for US and UK enterprise clients. Progressed from Associate Software Engineer to Software Engineer II. Re-engineered ADF pipelines for a 94% throughput gain on a multi-year audit migration, implemented Dual Write between D365 CE and Finance and Operations, led an on-premises to Azure CRM migration with zero data-integrity issues, and built and maintained 200+ Power Automate flows.',
+    duration: 'Jun 2026 - Dec 2026',
+    description: 'Built an Azure Function syncing Workday hires into Dynamics 365, delivered two production go-lives as primary technical consultant, migrated integrations to Dataverse application users and Microsoft Entra service principals, and tuned server-side C# plugins for high-concurrency execution.',
+  },
+  {
+    company: 'Devsinc (Microsoft Partner)',
+    position: 'Software Engineer I',
+    duration: 'Jun 2025 - Jun 2026',
+    description: 'Co-led the engineering delivery of a state legislative body\u2019s move from on-premises Dynamics CRM to the cloud, including ASP.NET Core integration modernisation, Logic Apps and SQL synchronisation, and a GitHub Actions and PAC CLI release pipeline.',
+  },
+  {
+    company: 'Devsinc (Microsoft Partner)',
+    position: 'Associate Software Engineer',
+    duration: 'Jan 2025 - Jun 2025',
+    description: 'First project: Azure Data Factory migration of 12+ years of audit history from Salesforce to Dynamics 365 for a UK organisation. JavaScript customisations, C# plugin enhancements and SSRS reports.',
   },
   {
     company: 'Biology Circle',
     position: 'Web Developer (Contract)',
     duration: 'Jul 2024 - Jan 2025',
-    description: 'Delivered a production academic journal platform on Open Journal Systems (PHP, MySQL) two weeks ahead of a three-month deadline, serving 500+ monthly researchers at 100% uptime, with a 40% increase in engagement and a 30% faster submission-to-review cycle.',
+    description: 'Built and launched a production academic journal platform on Open Journal Systems (PHP, MySQL), including custom theming, SMTP configuration, submission forms and hosting, delivered ahead of the contracted schedule.',
   },
 ];
 
@@ -162,10 +180,10 @@ const About = () => {
             built well, it disappears into the background. I build and integrate in that layer.
           </p>
           <p className="text-slate-400 leading-relaxed">
-            At a certified Microsoft Partner, I deliver Dynamics 365 CE, Power Platform, and Azure
-            solutions for US and UK clients across nonprofit, public sector, healthcare, and
-            financial services. I hold the Microsoft PL-200 certification and am building
-            deliberately toward the convergence of business applications, Azure, and AI.
+            I am a Senior Software Engineer at Devsinc, a certified Microsoft Partner, delivering
+            Dynamics 365 CE, Power Platform and Azure solutions for US and UK organisations across
+            nonprofit, public sector, logistics, healthcare and financial services. I hold three
+            active Microsoft certifications, including Agentic AI Business Solutions Architect Expert.
           </p>
         </motion.div>
 
@@ -233,7 +251,7 @@ const About = () => {
         </motion.h3>
         <div className="max-w-4xl">
           {experiences.map((exp) => (
-            <ExperienceCard key={exp.company} {...exp} />
+            <ExperienceCard key={exp.position} {...exp} />
           ))}
         </div>
       </div>
@@ -252,19 +270,20 @@ const About = () => {
           <div className="bg-slate-900/60 border border-slate-800 rounded-2xl p-6">
             <h4 className="text-amber-400 font-bold text-lg mb-2">Microsoft Certified</h4>
             <p className="text-slate-400 text-sm">
-              Power Platform Functional Consultant Associate (PL-200), valid through 2027.
+              Agentic AI Business Solutions Architect Expert, Power Platform Developer Associate and
+              Power Platform Functional Consultant Associate.
+            </p>
+          </div>
+          <div className="bg-slate-900/60 border border-slate-800 rounded-2xl p-6">
+            <h4 className="text-amber-400 font-bold text-lg mb-2">Shining Star Award</h4>
+            <p className="text-slate-400 text-sm">
+              Recognised at Devsinc in Q2 2026.
             </p>
           </div>
           <div className="bg-slate-900/60 border border-slate-800 rounded-2xl p-6">
             <h4 className="text-amber-400 font-bold text-lg mb-2">National Winner</h4>
             <p className="text-slate-400 text-sm">
-              1st place in the National Business Idea Competition among 55+ universities.
-            </p>
-          </div>
-          <div className="bg-slate-900/60 border border-slate-800 rounded-2xl p-6">
-            <h4 className="text-amber-400 font-bold text-lg mb-2">Enterprise Delivery</h4>
-            <p className="text-slate-400 text-sm">
-              94% pipeline performance gain and a CRM migration delivered with zero data-integrity issues.
+              1st place, National Business Idea Competition, FAST-NUCES, 2024.
             </p>
           </div>
         </div>

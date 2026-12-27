@@ -28,7 +28,7 @@ const Contact = () => {
     { icon: <FaEnvelope className="text-xl text-amber-400" />, label: 'Email', value: 'pervaizzahid55@gmail.com', link: 'mailto:pervaizzahid55@gmail.com' },
     { icon: <FaPhone className="text-xl text-amber-400" />, label: 'Phone', value: '+92 346 676 2841', link: 'tel:+923466762841' },
     { icon: <FaMapMarkerAlt className="text-xl text-amber-400" />, label: 'Location', value: 'Lahore, Pakistan · open to relocation and remote', link: null },
-    { icon: <FaBriefcase className="text-xl text-amber-400" />, label: 'Current Role', value: 'Software Engineer II at Devsinc (Microsoft Partner)', link: null },
+    { icon: <FaBriefcase className="text-xl text-amber-400" />, label: 'Current Role', value: 'Senior Software Engineer at Devsinc (Microsoft Partner)', link: null },
   ];
 
   const socialLinks = [

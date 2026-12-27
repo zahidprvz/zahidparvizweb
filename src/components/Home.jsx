@@ -1,9 +1,9 @@
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { FiArrowRight, FiDownload, FiGithub } from 'react-icons/fi';
-import resumeFile from '../assets/zahidparviz.pdf';
-import { profile, metrics, caseStudies, codeSamples, techStack } from '../data/content';
+import { FiArrowRight, FiGithub } from 'react-icons/fi';
+import PrimaryCta from './PrimaryCta';
+import { profile, metrics, caseStudies, codeSamples, techStack, certifications } from '../data/content';
 
 const fade = {
   hidden: { opacity: 0, y: 24 },
@@ -12,7 +12,7 @@ const fade = {
 
 const Home = () => {
   useEffect(() => {
-    document.title = 'Zahid Parviz | Dynamics 365 CE & Power Platform Engineer';
+    document.title = 'Zahid Parviz | Senior Software Engineer, Dynamics 365 CE & Power Platform';
   }, []);
 
   return (
@@ -25,7 +25,7 @@ const Home = () => {
             variants={fade} initial="hidden" animate="visible" custom={0}
             className="inline-block text-sm font-semibold tracking-wide text-amber-400 border border-amber-400/30 rounded-full px-4 py-1 mb-6"
           >
-            Microsoft Certified · PL-200 · Microsoft Partner delivery
+            Microsoft Certified · Agentic AI Business Solutions Architect Expert
           </motion.p>
           <motion.h1
             variants={fade} initial="hidden" animate="visible" custom={1}
@@ -46,9 +46,7 @@ const Home = () => {
             <Link to="/work" className="inline-flex items-center gap-2 bg-amber-400 text-slate-900 font-semibold px-6 py-3 rounded-full hover:bg-amber-300 transition-colors">
               View case studies <FiArrowRight />
             </Link>
-            <a href={resumeFile} download="Zahid_Parviz_Resume.pdf" className="inline-flex items-center gap-2 border border-slate-600 text-slate-200 font-semibold px-6 py-3 rounded-full hover:border-amber-400 hover:text-amber-400 transition-colors">
-              <FiDownload /> Resume
-            </a>
+            <PrimaryCta className="inline-flex items-center gap-2 border border-slate-600 text-slate-200 font-semibold px-6 py-3 rounded-full hover:border-amber-400 hover:text-amber-400 transition-colors" />
             <Link to="/contact" className="inline-flex items-center gap-2 text-slate-300 font-semibold px-4 py-3 hover:text-amber-400 transition-colors">
               Get in touch <FiArrowRight />
             </Link>
@@ -67,6 +65,23 @@ const Home = () => {
             >
               <div className="text-3xl font-bold text-amber-400">{m.value}</div>
               <div className="mt-2 text-sm text-slate-400 leading-snug">{m.label}</div>
+            </motion.div>
+          ))}
+        </div>
+      </section>
+
+      {/* Certifications */}
+      <section className="container mx-auto px-6 max-w-5xl mt-16">
+        <h2 className="text-3xl font-bold text-white mb-6">Microsoft certifications</h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          {certifications.map((c, i) => (
+            <motion.div
+              key={c.name}
+              variants={fade} initial="hidden" whileInView="visible" viewport={{ once: true }} custom={i}
+              className="bg-slate-800/60 border border-slate-700/60 rounded-2xl p-5"
+            >
+              <div className="text-sm font-semibold text-white leading-snug">{c.short}</div>
+              <div className="mt-2 text-xs text-slate-400">Earned {c.earned}</div>
             </motion.div>
           ))}
         </div>

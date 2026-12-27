@@ -2,8 +2,8 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { NavLink } from 'react-router-dom';
 import profileImage from '../assets/profile.png';
-import { FiDownload } from 'react-icons/fi';
-import resumeFile from '../assets/zahidparviz.pdf';
+import PrimaryCta from './PrimaryCta';
+import { profile } from '../data/content';
 
 const navLinks = [
   { name: 'Home', path: '/' },
@@ -31,7 +31,7 @@ const Header = () => {
           <img src={profileImage} alt="Zahid Parviz" className="w-11 h-11 rounded-full border-2 border-amber-400 p-0.5" />
           <span className="flex flex-col leading-tight">
             <span className="text-lg font-bold text-white">Zahid Parviz</span>
-            <span className="text-xs text-slate-400 hidden sm:block">Dynamics 365 CE & Power Platform Engineer</span>
+            <span className="text-xs text-slate-400 hidden sm:block">{profile.shortTitle}</span>
           </span>
         </NavLink>
 
@@ -41,10 +41,7 @@ const Header = () => {
               {link.name}
             </NavLink>
           ))}
-          <a href={resumeFile} download="Zahid_Parviz_Resume.pdf"
-             className="flex items-center gap-2 text-slate-900 bg-amber-400 px-4 py-2 rounded-full font-semibold hover:bg-amber-300 transition-colors">
-            <FiDownload /> Resume
-          </a>
+          <PrimaryCta className="flex items-center gap-2 text-slate-900 bg-amber-400 px-4 py-2 rounded-full font-semibold hover:bg-amber-300 transition-colors" />
         </nav>
 
         <button className="md:hidden text-white" onClick={toggleMenu} aria-label="Menu">
@@ -71,10 +68,8 @@ const Header = () => {
                 {link.name}
               </NavLink>
             ))}
-            <a href={resumeFile} download="Zahid_Parviz_Resume.pdf"
-               className="mt-4 flex items-center justify-center gap-2 text-slate-900 bg-amber-400 px-6 py-3 rounded-full font-bold">
-              <FiDownload /> Resume
-            </a>
+            <PrimaryCta onClick={toggleMenu}
+              className="mt-4 flex items-center justify-center gap-2 text-slate-900 bg-amber-400 px-6 py-3 rounded-full font-bold" />
           </div>
         </motion.div>
       </div>
