@@ -71,7 +71,7 @@ const experiences = [
     company: 'Devsinc (Microsoft Partner)',
     position: 'Senior Software Engineer',
     duration: 'Dec 2026 - Present',
-    description: 'Dynamics 365 CE, Power Platform and Azure delivery for US and UK organisations through international consulting partner engagements. Upgrading a global nonprofit\u2019s C# workflow assemblies to .NET 4.8, restoring blocked submissions on a state agency portal, and handling written client communication.',
+    description: 'Dynamics 365 CE, Power Platform and Azure delivery for US and UK organisations through international consulting partner engagements. Upgrading a global nonprofit\u2019s C# workflow assemblies to .NET 4.8, moving a state agency unit to a new supervisor without breaking its case routing, and handling written client communication.',
   },
   {
     company: 'Devsinc (Microsoft Partner)',
