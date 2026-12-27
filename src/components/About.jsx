@@ -71,19 +71,19 @@ const experiences = [
     company: 'Devsinc (Microsoft Partner)',
     position: 'Senior Software Engineer',
     duration: 'Dec 2026 - Present',
-    description: 'Dynamics 365 CE, Power Platform and Azure delivery for US and UK organisations through international consulting partner engagements. Leading a C# plugin upgrade programme for a global nonprofit, owning written client communication, and contributing to solution proposals.',
+    description: 'Dynamics 365 CE, Power Platform and Azure delivery for US and UK organisations through international consulting partner engagements. Upgrading a global nonprofit\u2019s C# workflow assemblies to .NET 4.8, restoring blocked submissions on a state agency portal, and handling written client communication.',
   },
   {
     company: 'Devsinc (Microsoft Partner)',
     position: 'Software Engineer II',
     duration: 'Jun 2026 - Dec 2026',
-    description: 'Built an Azure Function syncing Workday hires into Dynamics 365, delivered two production go-lives as primary technical consultant, migrated integrations to Dataverse application users and Microsoft Entra service principals, and tuned server-side C# plugins for high-concurrency execution.',
+    description: 'Built an Azure Function syncing Workday hires into Dynamics 365, rebuilt a US utility\u2019s nightly billing-to-CRM pipeline, ended a 47-day email-to-case outage for a state agency, and automated vendor invoice intake for a port logistics client.',
   },
   {
     company: 'Devsinc (Microsoft Partner)',
     position: 'Software Engineer I',
     duration: 'Jun 2025 - Jun 2026',
-    description: 'Co-led the engineering delivery of a state legislative body\u2019s move from on-premises Dynamics CRM to the cloud, including ASP.NET Core integration modernisation, Logic Apps and SQL synchronisation, and a GitHub Actions and PAC CLI release pipeline.',
+    description: 'Co-led the engineering delivery of a state legislative body\u2019s move from on-premises Dynamics CRM to the cloud, including ASP.NET Core integration modernisation, Logic Apps and SQL synchronisation, and a GitHub Actions and PAC CLI release pipeline. For a US healthcare organisation, delivered a Custom Page and Dual Write work between CRM and ERP.',
   },
   {
     company: 'Devsinc (Microsoft Partner)',
