@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import aboutImage from '../assets/aboutme.png';
+import aboutImage from '../assets/aboutme.jpg';
 import { SiDotnet, SiSharp, SiJavascript, SiGithubactions } from 'react-icons/si';
 import {
   FaDatabase, FaPlug, FaCode, FaCloud, FaMicrosoft,

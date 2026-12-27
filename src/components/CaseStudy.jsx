@@ -56,6 +56,14 @@ const CaseStudy = () => {
       <Section label="Context">{s.context}</Section>
       <Section label="Problem">{s.problem}</Section>
       <Section label="Approach">{s.approach}</Section>
+      {s.technical && (
+        <div className="mt-8">
+          <h2 className="text-sm font-semibold uppercase tracking-wider text-amber-400 mb-2">How it was built</h2>
+          <ul className="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed text-lg marker:text-amber-400">
+            {s.technical.map((t) => <li key={t}>{t}</li>)}
+          </ul>
+        </div>
+      )}
       <Section label="Result">{s.result}</Section>
 
       <div className="mt-8">
